@@ -7,7 +7,7 @@ LavaFish is a recipe generator
 ### 2. Sign up, Sign in, and guest/demo (12/2/2020, 1 days)
 * Users can sign up, sign in, sign out
 * Users can use a demo signed-in to try the site
-* Users can't use certain features without signing in (creating boards, posts & follow)
+* Users can't use certain features without signing in (creating boards, post)
 
 
 

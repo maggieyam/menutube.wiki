@@ -1,5 +1,5 @@
 # MVP List
-LavaFish is a recipe generator
+Menutube is a recipe generator
 ***
 
 ### 1. Host our site on Heroku (11/30/2020)
@@ -17,7 +17,7 @@ LavaFish is a recipe generator
 * User can drag meals to calendars
 * Set search bar 
 
-### 5. Profile 
+### 5. tags(12/4/2020, 1day)
 * Users can edit their profile page
 
 ### 6. comments

@@ -15,7 +15,7 @@ Menutube is a recipe generator
 
 ### 4. boards (12/3/2020, 1 day)
 * User can drag meals to calendars
-* Set search bar 
+
 
 ### 5. tags(12/4/2020, 1day)
 * Users can edit their profile page
@@ -24,3 +24,6 @@ Menutube is a recipe generator
 * Users can comment on others' posts
 
 ### 7. Production README (11/26/2020, 0.5 days)
+
+### bonus
+* Set search bar 

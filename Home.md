@@ -1,7 +1,6 @@
 Welcome to the LavaFish wiki!
 
-* [MVP List](https://github.com/maggieyam/LavaFish/wiki/MVP-List)
-* [Schema](https://github.com/maggieyam/LavaFish/wiki/Schema)
-* [Sample State](https://github.com/maggieyam/LavaFish/wiki/Sample-State)
-* [Frontend Routes and components](https://github.com/maggieyam/LavaFish/wiki/frontend-routes)
-* [Backend Routes](https://github.com/maggieyam/LavaFish/wiki/Backend-Routes)
+* [Background and Overview](https://github.com/maggieyam/LavaFish/wiki/Background-and-Overview)
+* [Functionality and MVP](https://github.com/maggieyam/LavaFish/wiki/MVP-List)
+* [Technologies and Technical Challenges](https://github.com/maggieyam/LavaFish/wiki/Technologies-and-Technical-Challenges)
+* [Group Members and Work Breakdown](https://github.com/maggieyam/LavaFish/wiki/Group-Members-and-Work-Breakdown)

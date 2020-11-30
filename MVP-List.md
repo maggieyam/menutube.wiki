@@ -1,5 +1,5 @@
 # MVP List
-Pintellect is an image sharing and social media service designed to enable saving and discovery of information or ideas on Science, Architecture, Philosophy and Art. 
+LavaFish is a recipe generator
 ***
 
 ### 1. Host our site on Heroku (11/30/2020)

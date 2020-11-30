@@ -18,8 +18,30 @@
 `id`  | integer | not null, primary key |
 `userId` | string | unique, indexed | 
 `title` | string | not null, indexed |
-`media` | string | not null|
+`media` | string | not null |
+`tags`  | string | not null |
+
 
 * index on userId,
 * index on title, 
 
+### `boards`
+`id`  | integer | not null, primary key |
+`userId` | string | unique, indexed | 
+`title` | string | not null, indexed |
+
+* index on userId,
+* index on title, 
+
+### tags
+`id`  | integer | not null, primary key |
+`name` | string | not null, indexed |
+
+* index on name, 
+
+### postTags
+`postId` | string | unique, indexed | 
+`tagId` | string | unique, indexed | 
+
+* index on postId,
+* index on tagId, 

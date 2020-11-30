@@ -47,11 +47,11 @@
         id: 11,
         createdBoardIds: [1,23,14],
         createdPostIds: [2, 3, 4],
-        email: "einstein@spaceX.com",      
+        email: "abc@gmail.com",      
       },
       25: {
         id: 25,
-        email: "picasso@moma.com",
+        email: "fish@gmail.com",
       }
     },
   },

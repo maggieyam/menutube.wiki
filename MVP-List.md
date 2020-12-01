@@ -1,6 +1,4 @@
-# MVP List
-Menutube is a recipe generator
-***
+
 
 ### 1. Host our site on Heroku (11/30/2020)
 

@@ -1,8 +1,8 @@
 ## Maggie: BackEnd
-* Set up backend routes (11/30/2020)
-* Set up backend for user (12/1/2020)
-* Set up backend for post (12/2/2020)
-* Set up backend for board (12/3/2020)
+* Set up backend routes for auth (11/30/2020)
+* Set up backend for posts, tags (12/1/2020)
+* Set up backend for boards (12/2/2020)
+* Set up backend for comments (12/3/2020)
 
 ## Tim: Flex (Lead)
 * Heroku (11/30/2020)

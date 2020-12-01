@@ -1,5 +1,6 @@
 ## BackEnd:
 * MongoDB for database
+* Mongoose for ODM
 * Express/Node JS for server
 
 ## FrontEnd:

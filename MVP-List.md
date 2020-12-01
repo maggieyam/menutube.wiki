@@ -13,12 +13,14 @@ Menutube is a recipe generator
 * Users can upload, edit and delete a video 
 * Users can tag ingredients, provide nutrient dropdown options per serve.
 
-### 4. boards (12/3/2020, 1 day)
+### 4. tags(12/4/2020, 1day)
+* Users can edit their profile page
+
+### 5. boards (12/3/2020, 1 day)
 * User can drag meals to calendars
 
 
-### 5. tags(12/4/2020, 1day)
-* Users can edit their profile page
+
 
 ### 6. comments
 * Users can comment on others' posts

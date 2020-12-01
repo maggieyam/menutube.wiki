@@ -8,7 +8,8 @@
 * Users can't use certain features without signing in (creating boards, post)
 
 ### 3. posts (12/2/2020, 1 day)
-* Users can upload, edit and delete a video 
+* Users can view other's posts.
+* Users who signed in can upload, edit and delete a video 
 * Users can tag ingredients, provide nutrient dropdown options per serve.
 
 ### 4. tags(12/3/2020, 1day)

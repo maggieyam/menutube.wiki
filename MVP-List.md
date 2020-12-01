@@ -15,6 +15,7 @@
 * Users can edit their profile page
 
 ### 5. boards (12/4/2020, 1 day)
+* This feature can only be used by user who is logged in
 * User can drag meals to calendars
 
 

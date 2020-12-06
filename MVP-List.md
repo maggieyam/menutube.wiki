@@ -15,12 +15,9 @@
 ### 4. tags(12/3/2020, 1day)
 * Users can edit their profile page
 
-### 5. boards (12/4/2020, 1 day)
+### 5. calendar (12/4/2020, 1 day)
 * This feature can only be used by user who is logged in
 * User can drag meals to calendars
-
-
-
 
 ### 6. comments
 * Users can comment on others' posts
